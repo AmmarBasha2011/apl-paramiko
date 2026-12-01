@@ -1,0 +1,20 @@
+{
+  "name": "paramiko",
+  "package": "paramiko",
+  "version": "1.0.0",
+  "title": "مكتبة paramiko — اتصال SSH للغة APL",
+  "description": "اتصال SSH. كلمات عربية للغة APL تلف حزمة paramiko.",
+  "entry": "paramiko_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paramiko"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paramiko"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paramiko"
+}
